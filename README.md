@@ -1,2 +1,2 @@
-# Kamola-Azimova
+# Hi guys
 my IT history
